@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kandan Project</title>
+    <link rel="stylesheet" href="kandan.css" />
+  </head>
+  <body>
+    <div id="main-container">
+      <h1>KANDAN APP</h1>
+      <div id="list-container">
+        <div id="backlog">
+          <h2>Backlog</h2>
+          <ol></ol>
+          <div>
+            <h4 class="total-task"></h4>
+            <button id="backlog-add-btn">+ Add Task</button>
+          </div>
+        </div>
+        <div id="doing">
+          <h2>Doing</h2>
+          <ol></ol>
+          <div>
+            <h4 class="total-task"></h4>
+            <button id="doing-add-btn">+ Add Task</button>
+          </div>
+        </div>
+        <div id="review">
+          <h2>Review</h2>
+          <ol></ol>
+          <div>
+            <h4 class="total-task"></h4>
+            <button id="review-add-btn">+ Add Task</button>
+          </div>
+        </div>
+        <div id="done">
+          <h2>Done</h2>
+          <ol></ol>
+          <div>
+            <h4 class="total-task"></h4>
+            <button id="done-add-btn">+ Add Task</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- task structure -->
+    <div id="taskdiv-listname-tasknumber" hidden>
+      <button class="short-view">
+        <!-- double click to see in detali -->
+        <p>task title</p>
+      </button>
+      <div class="detali-view" hidden>
+        <h3>task title</h3>
+        <p>task body</p>
+      </div>
+      <br />
+      <h5 class="date"></h5>
+      <button class="del-btn">delete</button>
+      <button class="move-btn">move</button>
+      <div class="move-btns" hidden>
+        <p>Where to move?</p>
+        <button class="move-to-backlog">Backlog</button>
+        <button class="move-to-doing">Doing</button>
+        <button class="move-to-review">Review</button>
+        <button class="move-to-done">Done</button>
+      </div>
+    </div>
+
+    <script src="kandan.js"></script>
+  </body>
+</html>
